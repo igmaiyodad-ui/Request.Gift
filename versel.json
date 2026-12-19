@@ -1,13 +1,28 @@
 {
   "version": 2,
-  "framework": null,
-  "functions": {
-    "api/index.php": { "runtime": "vercel-php@0.7.1" }
-  },
+  "builds": [
+    {
+      "src": "api/index.php",
+      "use": "vercel-php@0.7.1"
+    },
+    {
+      "src": "public/build/**",
+      "use": "@vercel/static"
+    }
+  ],
   "routes": [
-    { "src": "/build/(.*)", "dest": "/public/build/$1" },
-    { "src": "/(.*\\.(png|jpg|jpeg|gif|svg|ico|css|js|webp))", "dest": "/public/$1" },
-    { "src": "/(.*)", "dest": "/api/index.php" }
+    {
+      "src": "/build/(.*)",
+      "dest": "/public/build/$1"
+    },
+    {
+      "src": "/(.*\\.(png|jpg|jpeg|gif|svg|ico|css|js|webp))",
+      "dest": "/public/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/index.php"
+    }
   ],
   "env": {
     "APP_ENV": "production",

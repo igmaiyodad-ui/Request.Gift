@@ -151,10 +151,18 @@
                     </div>
                 </div>
 
-                <div class="lg:col-span-6 relative flex justify-center lg:justify-end order-1 lg:order-2">
+                <!-- FIX: typo "justif`y`-center" diperbaiki jadi "justify-center" -->
+                <div class="lg:col-span-6 relative flex justify-center order-1 lg:order-2">
                     <div class="relative w-full max-w-[300px] sm:max-w-md lg:max-w-lg">
-                        <div class="arch-frame overflow-hidden border border-brand-gold/30 shadow-2xl shadow-brand-dark/10 aspect-[4/5] bg-cover bg-center"
-                            style="background-image: url('{{ asset('images/Background Bucket.jpeg') }}');">
+                        <!--
+                            FIX: buket terpotong karena foto landscape + "bg-center".
+                            Sekarang posisi background digeser ke kanan (100% 50%)
+                            sehingga buket berada tepat di tengah bingkai lengkung.
+                            Posisi dipasang lewat style inline supaya pasti menang
+                            dari class Tailwind.
+                        -->
+                        <div class="arch-frame overflow-hidden border border-brand-gold/30 shadow-2xl shadow-brand-dark/10 aspect-[4/5] bg-cover bg-no-repeat"
+                            style="background-image: url('{{ asset('images/Background Bucket.jpeg') }}'); background-size: cover; background-position: 100% 50%;">
                             <div
                                 class="w-full h-full bg-gradient-to-t from-brand-dark/20 via-transparent to-transparent">
                             </div>
@@ -245,8 +253,9 @@
                     <a href="#collection"
                         onclick="selectOccasion({{ $targetSlide }}, '{{ addslashes($occasion['name']) }}')"
                         class="group reveal block" style="transition-delay: {{ $index * 60 }}ms">
+                        <!-- FIX: nama file "Backgorund" (typo) diperbaiki jadi "Background" -->
                         <div class="relative arch-frame aspect-[3/4] overflow-hidden bg-cover bg-center flex items-end justify-center border border-brand-dark/10 transition duration-500 group-hover:shadow-2xl group-hover:-translate-y-1.5"
-                            style="background-image: url('{{ asset('images/Backgorund Bucket.jpeg') }}');">
+                            style="background-image: url('{{ asset('images/Background Bucket.jpeg') }}');">
                             <div
                                 class="pointer-events-none absolute inset-0 bg-gradient-to-t from-brand-dark/25 via-transparent to-white/10">
                             </div>

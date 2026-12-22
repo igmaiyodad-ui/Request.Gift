@@ -50,6 +50,42 @@
     }
 }
 
+/*
+ * HERO FOTO BUKET (di tengah, tidak terpotong)
+ * - Bingkai dikunci rasio 5:6 supaya tidak jadi terlalu sempit/tinggi.
+ * - Foto memakai hero-bucket-portrait.jpg (sudah di-crop, buket di tengah).
+ * - !important dipakai supaya mengalahkan class Tailwind / inline style lama.
+ */
+.hero-arch {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 5 / 6;
+    height: auto !important;
+    margin-inline: auto;
+    overflow: hidden;
+    border-radius: 240px 240px 20px 20px;
+    background: #F3ECE3;
+}
+
+@media (max-width: 640px) {
+    .hero-arch {
+        border-radius: 140px 140px 16px 16px;
+    }
+}
+
+.hero-arch > img,
+.hero-arch .hero-photo {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    object-position: 50% 50% !important;
+    transform: none !important;
+}
+
 @keyframes floatSlow {
     0%, 100% {
         transform: translate3d(0, 0, 0) rotate(0deg);
@@ -187,6 +223,7 @@
 .orbit-nav-btn:active {
     transform: scale(0.94);
 }
+
 .rg-glass-pill {
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);

@@ -87,8 +87,7 @@
 
     <!-- 1. Editorial Hero Section -->
     <section id="hero"
-        class="relative min-h-[100dvh] flex items-center bg-brand-cream overflow-hidden"
-        style="padding-top: 108px; padding-bottom: 56px;">
+        class="hero-section relative min-h-[100dvh] flex items-center bg-brand-cream overflow-hidden">
         <!-- Soft Ambient Glow -->
         <div
             class="pointer-events-none absolute top-20 -left-24 w-64 sm:w-96 h-64 sm:h-96 rounded-full bg-brand-lavender blur-3xl opacity-80">
@@ -100,9 +99,9 @@
         <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 w-full relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
 
-                <!-- Image Column (Frame bunga lebih ke bawah & estetik) -->
+                <!-- Image Column -->
                 <div class="lg:col-span-6 relative flex justify-center order-1 lg:order-2">
-                    <div class="relative mx-auto w-full" style="max-width: 300px; margin-top: 16px;">
+                    <div class="hero-frame-wrap relative mx-auto w-full">
                         <!-- Aesthetic Offset Gold Wireframe behind the arch -->
                         <div class="pointer-events-none absolute arch-frame border border-brand-gold/40"
                             style="inset: -10px 10px 10px -10px; z-index: 0;"></div>
@@ -115,22 +114,21 @@
                             </div>
                         </div>
 
-                        <!-- Floating Badge EST 2026 (Terkunci rapi di pojok kanan atas) -->
-                        <div class="absolute z-20 rounded-full bg-white/95 backdrop-blur-md border border-brand-gold/40 flex flex-col items-center justify-center text-center shadow-lg"
-                            style="top: 18px; right: -16px; width: 68px; height: 68px;">
-                            <span class="text-[8px] tracking-[0.16em] uppercase text-brand-purple font-semibold leading-none">Est. 2026</span>
-                            <span class="font-serif italic text-xs text-brand-dark mt-1 leading-none">Blitar</span>
+                        <!-- Floating Badge EST 2026 -->
+                        <div class="hero-badge-est absolute z-20 rounded-full bg-white/95 backdrop-blur-md border border-brand-gold/40 flex flex-col items-center justify-center text-center shadow-lg">
+                            <span class="text-[8px] sm:text-[9px] lg:text-[10px] tracking-[0.16em] uppercase text-brand-purple font-semibold leading-none">Est. 2026</span>
+                            <span class="font-serif italic text-xs sm:text-sm lg:text-base text-brand-dark mt-1 leading-none">Blitar</span>
                         </div>
 
                         <!-- Floating Mini Card (Desktop / Tablet) -->
                         <div
-                            class="hidden sm:block absolute -left-10 bottom-8 w-40 bg-white/92 backdrop-blur-md p-2.5 rounded-2xl shadow-xl border border-brand-dark/5 animate-float-slow z-20">
+                            class="hidden sm:block absolute -left-8 lg:-left-12 bottom-8 lg:bottom-10 w-40 lg:w-44 bg-white/92 backdrop-blur-md p-2.5 lg:p-3 rounded-2xl shadow-xl border border-brand-dark/5 animate-float-slow z-20">
                             <img src="{{ asset('images/Bucket 5.png') }}" alt="Signature Bouquet"
-                                class="w-full h-32 object-contain drop-shadow-md">
+                                class="w-full h-32 lg:h-36 object-contain drop-shadow-md">
                             <div class="mt-2 pt-2 border-t border-brand-dark/5 flex items-center justify-between">
                                 <div>
-                                    <p class="font-serif text-xs font-semibold text-brand-dark leading-none">Classic Dark Roses</p>
-                                    <p class="text-[9px] text-brand-purple font-medium mt-1">Rp 299.000</p>
+                                    <p class="font-serif text-xs lg:text-sm font-semibold text-brand-dark leading-none">Classic Dark Roses</p>
+                                    <p class="text-[9px] lg:text-[10px] text-brand-purple font-medium mt-1">Rp 299.000</p>
                                 </div>
                                 <span class="text-xs text-brand-gold">✦</span>
                             </div>
@@ -139,7 +137,7 @@
                 </div>
 
                 <!-- Text Column -->
-                <div class="lg:col-span-6 space-y-5 sm:space-y-6 text-center lg:text-left order-2 lg:order-1">
+                <div class="lg:col-span-6 space-y-5 sm:space-y-6 lg:space-y-7 text-center lg:text-left order-2 lg:order-1">
                     <div
                         class="hero-enter inline-flex items-center justify-center lg:justify-start gap-2.5 text-[10px] sm:text-[11px] tracking-[0.22em] uppercase text-brand-gold font-medium">
                         <span class="w-6 sm:w-8 h-px bg-brand-gold"></span>

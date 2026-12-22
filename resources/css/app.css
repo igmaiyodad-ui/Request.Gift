@@ -83,6 +83,61 @@
     transform: none !important;
 }
 
+/* Responsive Hero Section & Frame (Mobile rapi & turun, Desktop tetap besar) */
+.hero-section {
+    padding-top: 112px;
+    padding-bottom: 56px;
+}
+
+.hero-frame-wrap {
+    max-width: 280px;
+    margin-top: 12px;
+}
+
+.hero-badge-est {
+    top: 14px;
+    right: -14px;
+    width: 64px;
+    height: 64px;
+}
+
+@media (min-width: 640px) {
+    .hero-section {
+        padding-top: 128px;
+        padding-bottom: 72px;
+    }
+
+    .hero-frame-wrap {
+        max-width: 400px;
+        margin-top: 0;
+    }
+
+    .hero-badge-est {
+        top: 18px;
+        right: -18px;
+        width: 82px;
+        height: 82px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-section {
+        padding-top: 136px;
+        padding-bottom: 84px;
+    }
+
+    .hero-frame-wrap {
+        max-width: 500px;
+    }
+
+    .hero-badge-est {
+        top: -12px;
+        right: -20px;
+        width: 96px;
+        height: 96px;
+    }
+}
+
 @keyframes floatSlow {
     0%, 100% {
         transform: translate3d(0, 0, 0) rotate(0deg);

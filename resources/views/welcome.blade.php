@@ -108,9 +108,8 @@
 
                         <!-- Main Arch Frame -->
                         <div class="relative z-10 arch-frame overflow-hidden border border-brand-gold/30 shadow-[0_24px_60px_rgba(61,43,76,0.16)] aspect-[4/5] bg-cover bg-no-repeat"
-                            style="background-image: url('{{ asset('images/Background Bucket.jpeg') }}'); background-size: cover; background-position: 85% 50%;">
-                            <div
-                                class="w-full h-full bg-gradient-to-t from-brand-dark/25 via-transparent to-white/10">
+                            style="background-image: url('{{ asset('images/Background Bucket.jpeg') }}'); background-size: cover; background-position: 100% 50%;">
+                            <div class="w-full h-full bg-gradient-to-t from-brand-dark/25 via-transparent to-white/10">
                             </div>
                         </div>
 
